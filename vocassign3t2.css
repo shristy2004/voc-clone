@@ -1,0 +1,335 @@
+  *,
+  *::before,
+  *::after {
+      box-sizing: border-box;
+  }
+
+  body {
+      font-family: "Segoe UI", sans-serif;
+      background-color: #f5f5f5;
+      margin: 0;
+      padding: 0;
+  }
+
+
+  .brand-header {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      padding: 20px 0;
+      background-color: #ffffff;
+      border-bottom: 5px solid #ddd;
+
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+
+  }
+
+  .brand-logo {
+      height: 48px;
+      width: auto;
+  }
+
+  .brand-title {
+      font-size: 26px;
+      font-weight: bold;
+      color: #2c3e50;
+      font-family: "Poppins", system-ui, -apple-system, Arial, sans-serif;
+  }
+
+
+  .container {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 30px;
+      background-color: white;
+      border-radius: 8px;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  }
+
+
+  h1 {
+      text-align: center;
+      color: #333333;
+      margin-bottom: 20px;
+  }
+
+
+  .field {
+      border: 2px solid #cfcfe8;
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin: 18px 0;
+      background: transparent;
+  }
+
+  .field legend {
+      padding: 0 10px;
+      font-size: 14px;
+      color: #6c63ff;
+      font-weight: 600;
+  }
+
+
+  .field input {
+      width: 100%;
+      border: 0;
+      outline: 0;
+      background: transparent;
+      font-size: 20px;
+      color: #333;
+  }
+
+  .field input::placeholder {
+      color: #9aa0ad;
+  }
+
+
+  .field:focus-within {
+      border-color: #6c63ff;
+      box-shadow: 0 0 0 3px rgba(108, 99, 255, .12);
+  }
+
+  button {
+      width: 100%;
+      margin-top: 20px;
+      font-weight: bold;
+      padding: 12px;
+      font-size: 16px;
+      color: white;
+      background-color: rgb(17, 6, 6);
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background-color 0.3s ease, transform 0.15s ease;
+  }
+
+  button:hover {
+      background-color: blue;
+      transform: translateY(-1px);
+  }
+
+  button:focus {
+      outline: 3px solid rgba(108, 99, 255, .18);
+      outline-offset: 2px;
+  }
+
+
+  .card {
+      position: relative;
+      background: linear-gradient(135deg, #f9fafb, #f0f9ff);
+      border: 1px solid rgba(17, 24, 39, 0.08);
+      border-radius: 20px;
+      padding: 28px;
+      margin: 30px auto;
+      max-width: 720px;
+      box-shadow: 0 12px 28px rgba(16, 24, 40, 0.08);
+      transition: transform .25s ease, box-shadow .25s ease;
+      overflow: hidden;
+  }
+
+
+  .card::before {
+      content: "";
+      position: absolute;
+      inset: -60px auto auto -60px;
+
+      width: 180px;
+      height: 180px;
+      background: radial-gradient(120px 120px at 60% 60%, #e8f0ff 0%, transparent 70%);
+      pointer-events: none;
+  }
+
+
+  .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 18px 36px rgba(16, 24, 40, 0.12);
+  }
+
+
+  .card h3 {
+      margin: 12px 0 16px;
+      font-size: 24px;
+      font-weight: 700;
+      letter-spacing: .2px;
+      color: #0f172a;
+      text-align: center;
+  }
+
+  .card h4 {
+      margin: 18px 0 10px;
+      font-size: 16px;
+      font-weight: 700;
+      color: #111827;
+      text-align: center;
+  }
+
+
+  .card h3::after {
+      content: "";
+      display: block;
+      width: 56px;
+      height: 3px;
+      margin: 10px auto 0;
+      border-radius: 6px;
+      background: linear-gradient(90deg, #1677ff, #6c63ff);
+      opacity: .85;
+  }
+
+  .card p {
+      margin: 8px 0;
+      color: #374151;
+      font-size: 15px;
+      line-height: 1.55;
+  }
+
+
+  .card img {
+      display: block;
+      width: 110px;
+      height: 110px;
+      margin: -18px auto 10px;
+      object-fit: cover;
+      border-radius: 14px;
+      border: 4px solid #fff;
+      box-shadow: 0 10px 22px rgba(0, 0, 0, 0.12);
+      background: #f3f4f6;
+  }
+
+
+  .card a {
+      display: inline-block;
+      margin-top: 10px;
+      color: #0b63f6;
+      font-weight: 600;
+      text-decoration: none;
+      border-bottom: 2px solid transparent;
+      transition: color .2s ease, border-color .2s ease, transform .2s ease;
+  }
+
+  .card a:hover {
+      color: #084ccf;
+      border-color: rgba(11, 99, 246, .3);
+      transform: translateY(-1px);
+  }
+
+
+  .assignment-status {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 10px 0;
+      justify-content: center;
+  }
+
+  .assignment-status span,
+  .assignment-status .chip {
+      display: flexbox;
+
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      border-radius: 10px;
+      font-size: 13px;
+      font-weight: 600;
+      line-height: 1;
+      color: #1f2937;
+      background: #eef2f7;
+      border: 1px solid rgba(2, 6, 23, .06);
+      box-shadow: 0 2px 6px rgba(15, 23, 42, .06);
+  }
+
+
+  .assignment-status .ok {
+      color: #16a34a;
+      background: rgba(22, 163, 74, .12);
+      border-color: rgba(22, 163, 74, .24);
+      text-align: center;
+  }
+
+  .assignment-status .bad {
+      color: #ef4444;
+      background: rgba(239, 68, 68, .12);
+      border-color: rgba(239, 68, 68, .24);
+  }
+
+
+  .chart-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 22px;
+      margin-top: 18px;
+  }
+
+  .chart-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      max-width: 140px;
+      text-align: center;
+  }
+
+  .chart-item p {
+      margin: 8px 0 0;
+      font-size: 13px;
+      color: #475569;
+  }
+
+
+  .spinner {
+      width: 36px;
+      height: 36px;
+      margin: 22px auto;
+      border-radius: 50%;
+      border: 3px solid #e5e7eb;
+      border-top-color: #1677ff;
+      animation: spin .9s linear infinite;
+      display: none;
+  }
+
+  @keyframes spin {
+      to {
+          transform: rotate(360deg);
+      }
+  }
+
+
+  #toast {
+      position: fixed;
+      left: 50%;
+      bottom: 18px;
+      transform: translateX(-50%) translateY(10px);
+      background: #111827;
+      color: #fff;
+      padding: 10px 14px;
+      border-radius: 12px;
+      box-shadow: 0 14px 28px rgba(0, 0, 0, .24);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity .25s ease, transform .25s ease;
+      font-size: 14px;
+      z-index: 50;
+  }
+
+  #toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+  }
+
+
+  @media (max-width: 560px) {
+      .card {
+          padding: 22px;
+          border-radius: 18px;
+      }
+
+      .card h3 {
+          font-size: 21px;
+      }
+
+      .card img {
+          width: 96px;
+          height: 96px;
+      }
+  }

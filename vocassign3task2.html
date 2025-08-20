@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VaultofCodes - Certificate Verifier (Dev)</title>
+    <link rel="stylesheet" href="vocassign3t2.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+      <header class="brand-header">
+        <img src="logoo.png" alt="VaultofCodes Logo" class="brand-logo" />
+        <h1 class="brand-title">VaultofCodes</h1>
+    </header>
+
+    <main>
+        <div class="container">
+
+            <fieldset class="field">
+                <legend>E-mail</legend>
+                <input id="identifier" type="text" placeholder="Enter mail or ID">
+
+            </fieldset>
+            <button onclick="verifyStudent()">Verify</button>
+        </div>
+
+        <div id="result"></div>
+        <div class="spinner hidden"></div>
+    </main>
+     <div id="toast"></div>
+    <script src="vocassign3t2.js"></script>
+</body>
+</html>
